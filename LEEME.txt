@@ -1,0 +1,23 @@
+PAQUETE PARA GITHUB — Espectros IMSS · 3D
+=========================================
+
+Sube TODO el contenido de esta carpeta a un repositorio de GitHub y activa
+GitHub Pages (Settings -> Pages -> Deploy from branch -> main / root).
+
+Archivos:
+  index.html                 Pagina principal (elige interactivo o AR).
+  espectro_interactivo.html  Grafico interactivo (Plotly, se abre en el navegador).
+  ar.html                    AR: apunta la camara al grafico -> modelo 3D encima.
+  place.html                 Respaldo: coloca el modelo en tu mesa.
+  marcador.png               IMPRIME esto en el poster (es lo que rastrea la camara).
+  targets.mind               Huella del marcador (NO depende de la URL).
+  models/                    Modelos 3D (.glb Android/web, .usdz iPhone).
+  poster.png                 Imagen de carga.
+
+DESPUES DE PUBLICAR:
+  Genera un QR que apunte a la URL de tu index (o de ar.html) y imprimelo
+  junto al marcador. Comando:
+     python scripts/finalizar_para_github.py espectro https://TU_USUARIO.github.io/TU_REPO/
+
+El visitante: escanea el QR -> se abre la web -> apunta al marcador -> AR.
+Para que la AR funcione hace falta que la pagina este en https (GitHub Pages lo es).
